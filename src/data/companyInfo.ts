@@ -1,0 +1,57 @@
+export const COMPANY_INFO = {
+  name: 'Bichtech',
+  legalName: 'Bichtech Computers & Gadgets Hub Kaduna',
+  tagline: 'Your #1 Plug for Laptops, MacBooks, Gadgets & Accessories in Kaduna',
+  address: 'Er 9 Makama Road, Unguwar Kanawa, Kaduna, Nigeria',
+  shortAddress: 'Er 9 Makama Road, Unguwar Kanawa, Kaduna',
+  phone: '08039197650',
+  formattedPhone: '+234 803 919 7650',
+  rawPhone: '08039197650',
+  whatsappNumber: '2348039197650',
+  whatsappFormatted: '08039197650',
+  email: 'bichitech49@gmail.com',
+  workingHours: {
+    weekdays: 'Monday – Saturday: 8:30 AM – 7:30 PM',
+    sunday: 'Sunday: 1:00 PM – 6:00 PM (WhatsApp & Pickups)',
+  },
+  bankDetails: {
+    bankName: 'Moniepoint / OPay / Kuda / First Bank',
+    accountName: 'Bichtech Computers Kaduna',
+    accountNumber: '8039197650',
+  },
+  kadunaAreas: [
+    'Unguwar Kanawa (Store Vicinity - Free Pickup)',
+    'Kawo & NDA Area',
+    'Malali & Isa Kaita',
+    'Barnawa & Narayi',
+    'Sabon Tasha & Television',
+    'Tudun Wada & Kabala',
+    'Rigasa & Rigachikun',
+    'Millennium City & Danbushiya',
+    'Kaduna Central Market / Ahmadu Bello Way',
+    'Chikun / Maraban Rido',
+    'Kaduna North / Hanwa / Zaria axis',
+  ],
+  guarantees: [
+    {
+      title: 'Kaduna Physical Shop',
+      description: 'Visit our store at Er 9 Makama Road, Unguwar Kanawa to inspect and test before buying.',
+      icon: 'MapPin',
+    },
+    {
+      title: 'Hardware Warranty',
+      description: 'All laptops & phones include 3 to 12 months comprehensive hardware warranty and support.',
+      icon: 'ShieldCheck',
+    },
+    {
+      title: 'Same-Day Kaduna Delivery',
+      description: 'Prompt delivery right to your doorstep across Kaduna city within 2-4 hours.',
+      icon: 'Truck',
+    },
+    {
+      title: 'Direct WhatsApp Deals',
+      description: 'Negotiate, request live video inspection, and confirm orders directly with our sales team.',
+      icon: 'MessageCircle',
+    },
+  ],
+};

@@ -1,0 +1,6 @@
+{
+  "name": "Bichtech - Computers & Gadgets Kaduna",
+  "description": "E-commerce store for computers, MacBooks, laptops, smartphones, and tech accessories in Kaduna, Nigeria with WhatsApp ordering and physical store pickup at Makama Road.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
